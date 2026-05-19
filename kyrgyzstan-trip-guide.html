@@ -1,0 +1,1387 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>吉爾吉斯行前指南 2026 · Kyrgyzstan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cream: #F5F0E8;
+  --sand: #E8DFD0;
+  --stone: #C4B49A;
+  --earth: #8B7355;
+  --bark: #5C4A32;
+  --night: #1C1810;
+  --sky: #7BA7BC;
+  --sky-light: #D4E8F0;
+  --grass: #6B9E5E;
+  --grass-light: #D6EACE;
+  --sunset: #C8714A;
+  --sunset-light: #F5DDD3;
+  --snow: #E8F0F5;
+  --gold: #C49A2E;
+  --gold-light: #F5EDD4;
+  --text: #2A2118;
+  --text-mid: #6B5D4A;
+  --text-light: #9B8B78;
+  --border: rgba(139,115,85,0.2);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ── NAV ── */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--night);
+  display: flex;
+  align-items: center;
+  gap: 0;
+  padding: 0 2rem;
+  height: 52px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+nav::-webkit-scrollbar { display: none; }
+nav a {
+  color: rgba(255,255,255,0.55);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  padding: 0 14px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+nav a:hover, nav a.active {
+  color: #fff;
+  border-bottom-color: var(--stone);
+}
+nav .nav-title {
+  color: var(--stone);
+  font-family: 'Playfair Display', serif;
+  font-size: 14px;
+  margin-right: 20px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ── HERO ── */
+.hero {
+  background: var(--night);
+  padding: 80px 2rem 60px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 100%, rgba(123,167,188,0.15) 0%, transparent 70%);
+}
+.hero-eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: var(--stone);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 6vw, 64px);
+  color: #fff;
+  font-weight: 400;
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+.hero h1 em {
+  font-style: italic;
+  color: var(--stone);
+}
+.hero-sub {
+  color: rgba(255,255,255,0.5);
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
+.hero-dates {
+  display: inline-flex;
+  gap: 32px;
+  margin-top: 36px;
+  padding: 16px 32px;
+  border: 0.5px solid rgba(255,255,255,0.15);
+  border-radius: 2px;
+}
+.hero-date-item { text-align: center; }
+.hero-date-label { font-size: 10px; letter-spacing: 0.1em; color: rgba(255,255,255,0.35); margin-bottom: 4px; }
+.hero-date-val { font-size: 16px; color: rgba(255,255,255,0.85); font-weight: 500; }
+
+/* ── SECTION ── */
+.section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 2rem;
+}
+.section + .section { padding-top: 0; }
+
+.section-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--text);
+}
+.section-heading .line {
+  flex: 1;
+  height: 0.5px;
+  background: var(--border);
+  margin-top: 4px;
+}
+
+/* ── OVERVIEW GRID ── */
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 28px;
+}
+.ov-card {
+  background: var(--sand);
+  border-radius: 4px;
+  padding: 20px 16px;
+  text-align: center;
+}
+.ov-label { font-size: 10px; letter-spacing: 0.1em; color: var(--text-light); text-transform: uppercase; margin-bottom: 6px; }
+.ov-val { font-size: 22px; font-weight: 500; color: var(--text); }
+.ov-sub { font-size: 12px; color: var(--text-mid); margin-top: 3px; }
+
+/* ── ELEV BAR ── */
+.elev-section {
+  background: var(--sand);
+  border-radius: 4px;
+  padding: 20px 20px 16px;
+  margin-bottom: 12px;
+}
+.elev-label { font-size: 11px; letter-spacing: 0.06em; color: var(--text-light); margin-bottom: 12px; }
+.elev-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  height: 72px;
+}
+.elev-col { flex: 1; display: flex; flex-direction: column; align-items: center; }
+.elev-block { width: 100%; border-radius: 2px 2px 0 0; }
+.elev-name { font-size: 9px; color: var(--text-light); margin-top: 5px; text-align: center; line-height: 1.3; }
+.elev-m { font-size: 10px; color: var(--text-mid); font-weight: 500; }
+
+/* ── ARRIVAL TIMELINE ── */
+.timeline {
+  position: relative;
+  padding-left: 24px;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 7px; top: 8px; bottom: 8px;
+  width: 1px;
+  background: var(--border);
+}
+.tl-item {
+  position: relative;
+  margin-bottom: 16px;
+}
+.tl-dot {
+  position: absolute;
+  left: -24px; top: 6px;
+  width: 9px; height: 9px;
+  border-radius: 50%;
+  background: var(--stone);
+}
+.tl-dot.accent { background: var(--grass); }
+.tl-dot.warn { background: var(--sunset); }
+.tl-title { font-size: 14px; font-weight: 500; color: var(--text); }
+.tl-sub { font-size: 13px; color: var(--text-mid); margin-top: 2px; }
+
+/* ── DAY CARDS ── */
+.day-card {
+  background: #fff;
+  border: 0.5px solid var(--border);
+  border-radius: 6px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+.day-header {
+  display: flex;
+  align-items: stretch;
+}
+.day-num {
+  min-width: 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 10px;
+  background: var(--night);
+  color: #fff;
+}
+.dn-label { font-size: 9px; letter-spacing: 0.12em; color: rgba(255,255,255,0.45); }
+.dn-num { font-size: 28px; font-family: 'Playfair Display', serif; line-height: 1; }
+.dn-date { font-size: 10px; color: rgba(255,255,255,0.45); margin-top: 4px; }
+.day-card.highlight .day-num { background: var(--grass); }
+.day-meta {
+  flex: 1;
+  padding: 16px 20px;
+  border-bottom: 0.5px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.day-route { font-size: 16px; font-weight: 500; color: var(--text); margin-bottom: 8px; }
+.tags { display: flex; flex-wrap: wrap; gap: 5px; }
+.tag {
+  font-size: 11px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-weight: 400;
+}
+.tag-earth { background: var(--sand); color: var(--bark); }
+.tag-sky { background: var(--sky-light); color: #2A5F78; }
+.tag-grass { background: var(--grass-light); color: #2F5A28; }
+.tag-sunset { background: var(--sunset-light); color: #7A3A25; }
+.tag-gold { background: var(--gold-light); color: #6B4F10; }
+.tag-snow { background: var(--snow); color: #3A5A6B; }
+
+.day-body { padding: 20px; }
+
+.sub-heading {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--text-light);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  margin-top: 16px;
+}
+.sub-heading:first-child { margin-top: 0; }
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 4px;
+}
+.info-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-bottom: 4px;
+}
+.info-card {
+  background: var(--cream);
+  border-radius: 4px;
+  padding: 12px 14px;
+}
+.ic-title { font-size: 12px; font-weight: 500; color: var(--text-mid); margin-bottom: 5px; }
+.ic-text { font-size: 12px; color: var(--text); line-height: 1.55; }
+
+/* ── OBSERVATION BOX ── */
+.obs-box {
+  background: var(--gold-light);
+  border-left: 3px solid var(--gold);
+  border-radius: 0 4px 4px 0;
+  padding: 14px 16px;
+  margin-top: 12px;
+}
+.obs-title {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--earth);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+.obs-item {
+  font-size: 12px;
+  color: var(--bark);
+  line-height: 1.55;
+  display: flex;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+.obs-item:last-child { margin-bottom: 0; }
+.obs-dot { width: 4px; height: 4px; border-radius: 50%; background: var(--gold); flex-shrink: 0; margin-top: 7px; }
+
+/* ── WEATHER GRID ── */
+.weather-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 4px;
+}
+.w-card {
+  background: var(--sand);
+  border-radius: 4px;
+  padding: 14px 12px;
+  text-align: center;
+}
+.w-card.cold { background: var(--snow); }
+.w-loc { font-size: 11px; font-weight: 500; color: var(--text-mid); margin-bottom: 3px; }
+.w-days { font-size: 10px; color: var(--text-light); margin-bottom: 10px; }
+.w-icon { font-size: 22px; margin-bottom: 6px; }
+.w-temp-hi { font-size: 20px; font-weight: 500; color: var(--text); }
+.w-temp-lo { font-size: 12px; color: var(--text-light); margin-top: 2px; }
+.rain-wrap { margin-top: 8px; background: rgba(0,0,0,0.08); border-radius: 999px; height: 3px; overflow: hidden; }
+.rain-fill { height: 3px; border-radius: 999px; background: var(--sky); }
+.rain-pct { font-size: 10px; color: var(--text-light); margin-top: 3px; }
+
+/* ── OUTFIT ── */
+.outfit-day {
+  border: 0.5px solid var(--border);
+  border-radius: 4px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+.outfit-day-header {
+  background: var(--sand);
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.outfit-day-label { font-size: 13px; font-weight: 500; color: var(--text); }
+.outfit-day-body {
+  padding: 14px 16px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.outfit-col-title { font-size: 11px; font-weight: 500; color: var(--text-mid); margin-bottom: 7px; }
+.outfit-item { font-size: 12px; color: var(--text); line-height: 1.5; margin-bottom: 3px; display: flex; gap: 7px; }
+.outfit-check { color: var(--grass); flex-shrink: 0; font-weight: 500; }
+.outfit-tip {
+  border-top: 0.5px solid var(--border);
+  padding: 10px 16px;
+  font-size: 12px;
+  color: var(--text-mid);
+  line-height: 1.6;
+}
+.outfit-tip.cold { background: var(--snow); color: #2A5F78; }
+.outfit-tip.warn { background: var(--sunset-light); color: #7A3A25; }
+
+/* ── PACK LIST ── */
+.pack-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.pack-card {
+  background: #fff;
+  border: 0.5px solid var(--border);
+  border-radius: 4px;
+  padding: 16px 18px;
+}
+.pack-cat {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-light);
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 0.5px solid var(--border);
+}
+.pack-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text);
+  margin-bottom: 6px;
+  line-height: 1.45;
+}
+.pack-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--stone); flex-shrink: 0; margin-top: 7px; }
+.pack-dot.must { background: var(--grass); }
+.must-label {
+  font-size: 10px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--grass-light);
+  color: #2F5A28;
+  margin-left: 4px;
+  flex-shrink: 0;
+}
+
+/* ── DIST ROW ── */
+.dist-row { display: flex; gap: 16px; margin-bottom: 14px; }
+.dist-item { font-size: 12px; color: var(--text-mid); display: flex; align-items: center; gap: 5px; }
+.dist-icon { font-size: 14px; }
+
+/* ── ACCOM ── */
+.accom-row {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 0.5px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-mid);
+}
+.accom-name { font-weight: 500; color: var(--text); }
+
+/* ── NOTE ── */
+.note {
+  background: var(--sunset-light);
+  border-left: 3px solid var(--sunset);
+  border-radius: 0 4px 4px 0;
+  padding: 14px 16px;
+  font-size: 13px;
+  color: var(--bark);
+  line-height: 1.65;
+  margin-top: 20px;
+}
+
+.section-divider {
+  max-width: 900px;
+  margin: 0 auto;
+  border: none;
+  border-top: 0.5px solid var(--border);
+}
+
+/* ── FOOTER ── */
+footer {
+  background: var(--night);
+  color: rgba(255,255,255,0.4);
+  text-align: center;
+  padding: 32px 2rem;
+  font-size: 12px;
+  letter-spacing: 0.05em;
+}
+
+/* ── SCROLL ANIMATION ── */
+.fade-in {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (max-width: 640px) {
+  .info-grid, .info-grid-2 { grid-template-columns: 1fr; }
+  .weather-grid { grid-template-columns: repeat(2, 1fr); }
+  .outfit-day-body { grid-template-columns: 1fr; }
+  .pack-grid { grid-template-columns: 1fr; }
+  .overview-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero-dates { flex-direction: column; gap: 16px; padding: 16px 24px; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="nav-title">🇰🇬 吉爾吉斯 2026</span>
+  <a href="#overview">總覽</a>
+  <a href="#arrival">抵達</a>
+  <a href="#day1">Day 1</a>
+  <a href="#day2">Day 2</a>
+  <a href="#day3">Day 3</a>
+  <a href="#day4">Day 4</a>
+  <a href="#day5">Day 5</a>
+  <a href="#day6">Day 6</a>
+  <a href="#day7">Day 7</a>
+  <a href="#day8">Day 8</a>
+  <a href="#weather">天氣</a>
+  <a href="#outfit">穿搭</a>
+  <a href="#pack">打包</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-eyebrow">走進遊牧之心 · 高山頌湖 · Song Kol</div>
+  <h1>吉爾吉斯<br><em>八天行前指南</em></h1>
+  <div class="hero-sub">BekRuby / go2mountains · 拼團行程</div>
+  <div class="hero-dates">
+    <div class="hero-date-item">
+      <div class="hero-date-label">抵達比什凱克</div>
+      <div class="hero-date-val">5 / 22</div>
+    </div>
+    <div class="hero-date-item">
+      <div class="hero-date-label">行程開始</div>
+      <div class="hero-date-val">5 / 24</div>
+    </div>
+    <div class="hero-date-item">
+      <div class="hero-date-label">行程結束</div>
+      <div class="hero-date-val">5 / 31</div>
+    </div>
+    <div class="hero-date-item">
+      <div class="hero-date-label">最高海拔</div>
+      <div class="hero-date-val">3,200 m</div>
+    </div>
+  </div>
+</header>
+
+<!-- OVERVIEW -->
+<section class="section" id="overview">
+  <div class="section-heading">
+    <h2>行程總覽</h2>
+    <div class="line"></div>
+  </div>
+  <div class="overview-grid fade-in">
+    <div class="ov-card">
+      <div class="ov-label">自由活動</div>
+      <div class="ov-val">5/22–23</div>
+      <div class="ov-sub">比什凱克探索</div>
+    </div>
+    <div class="ov-card">
+      <div class="ov-label">正式行程</div>
+      <div class="ov-val">8天8夜</div>
+      <div class="ov-sub">含最後一晚住宿</div>
+    </div>
+    <div class="ov-card">
+      <div class="ov-label">最高點</div>
+      <div class="ov-val">3,200 m</div>
+      <div class="ov-sub">頌湖 Song-Kul Day 7</div>
+    </div>
+  </div>
+  <div class="elev-section fade-in">
+    <div class="elev-label">海拔變化（Day 1 → Day 8）</div>
+    <div class="elev-bars">
+      <div class="elev-col">
+        <div class="elev-m" style="font-size:9px;color:#6B5D4A;margin-bottom:3px;">1800</div>
+        <div class="elev-block" style="height:32px;background:#6B9E5E;opacity:0.6;"></div>
+        <div class="elev-name">D1<br>Chon-Kemin</div>
+      </div>
+      <div class="elev-col">
+        <div class="elev-m" style="font-size:9px;color:#6B5D4A;margin-bottom:3px;">1700</div>
+        <div class="elev-block" style="height:28px;background:#6B9E5E;opacity:0.6;"></div>
+        <div class="elev-name">D2<br>Karakol</div>
+      </div>
+      <div class="elev-col">
+        <div class="elev-m" style="font-size:9px;color:#6B5D4A;margin-bottom:3px;">1700</div>
+        <div class="elev-block" style="height:28px;background:#6B9E5E;opacity:0.6;"></div>
+        <div class="elev-name">D3<br>Karakol</div>
+      </div>
+      <div class="elev-col">
+        <div class="elev-m" style="font-size:9px;color:#6B5D4A;margin-bottom:3px;">2600</div>
+        <div class="elev-block" style="height:48px;background:#6B9E5E;opacity:0.8;"></div>
+        <div class="elev-name">D4<br>Altyn-Arashan</div>
+      </div>
+      <div class="elev-col">
+        <div class="elev-m" style="font-size:9px;color:#6B5D4A;margin-bottom:3px;">1600</div>
+        <div class="elev-block" style="height:26px;background:#6B9E5E;opacity:0.6;"></div>
+        <div class="elev-name">D5<br>Issyk-Kul南</div>
+      </div>
+      <div class="elev-col">
+        <div class="elev-m" style="font-size:9px;color:#6B5D4A;margin-bottom:3px;">1600</div>
+        <div class="elev-block" style="height:26px;background:#6B9E5E;opacity:0.6;"></div>
+        <div class="elev-name">D6<br>Bokonbaevo</div>
+      </div>
+      <div class="elev-col">
+        <div class="elev-m" style="font-size:9px;color:#5C4A32;margin-bottom:3px;font-weight:500;">3200</div>
+        <div class="elev-block" style="height:72px;background:#6B9E5E;"></div>
+        <div class="elev-name" style="font-weight:500;color:#5C4A32;">D7<br>Song-Kul ★</div>
+      </div>
+      <div class="elev-col">
+        <div class="elev-m" style="font-size:9px;color:#6B5D4A;margin-bottom:3px;">800</div>
+        <div class="elev-block" style="height:10px;background:#6B9E5E;opacity:0.4;"></div>
+        <div class="elev-name">D8<br>Bishkek</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- ARRIVAL -->
+<section class="section" id="arrival">
+  <div class="section-heading">
+    <h2>抵達 & 集合說明</h2>
+    <div class="line"></div>
+  </div>
+  <div class="timeline fade-in">
+    <div class="tl-item">
+      <div class="tl-dot accent"></div>
+      <div class="tl-title">5/22（四）下午 5 點多 — 抵達比什凱克</div>
+      <div class="tl-sub">前往 Pristine Hotel（五月拼團集合飯店）。Go2Mountains 提供免費接機服務。</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-title">5/22–23 — 自由活動兩天</div>
+      <div class="tl-sub">換匯、逛 Globus 超市、Kulikov 甜點、Shoro 街頭飲料。感受市區節奏、調整時差。</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot accent"></div>
+      <div class="tl-title">5/24（日）早上 9:00–10:00 — 正式行程出發</div>
+      <div class="tl-sub">確切時間提前一週由 WhatsApp 群組通知。請在此前完成早餐並備妥行李。大件行李可寄放飯店。</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot warn"></div>
+      <div class="tl-title">5/31（日）晚間 8–9 點 — 行程結束</div>
+      <div class="tl-sub">告別晚宴後導遊送回 Pristine Hotel。若搭紅眼班機可安排晚宴後直送機場，費用含在行程內。</div>
+    </div>
+  </div>
+  <div class="note fade-in">
+    <strong>住宿費用提醒：</strong>代訂雙人房 $80 USD／晚，單人房 $60 USD／晚。若需單人房（無法湊雙），每晚加收 $40 USD。提早入住（6點後）加 $40 USD；6點前需支付全額房費。
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- DAY 1 -->
+<section class="section" id="day1">
+  <div class="section-heading">
+    <h2>八天行程</h2>
+    <div class="line"></div>
+  </div>
+
+  <div class="day-card fade-in">
+    <div class="day-header">
+      <div class="day-num">
+        <div class="dn-label">DAY</div>
+        <div class="dn-num">1</div>
+        <div class="dn-date">5/24</div>
+      </div>
+      <div class="day-meta">
+        <div class="day-route">比什凱克 → Burana Tower → Chon-Kemin 山谷</div>
+        <div class="tags">
+          <span class="tag tag-earth">騎馬 2–3h</span>
+          <span class="tag tag-gold">絲路古塔</span>
+          <span class="tag tag-earth">1,800m</span>
+          <span class="tag tag-earth">約 150 km</span>
+        </div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="sub-heading">景點介紹</div>
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="ic-title">Burana 塔</div>
+          <div class="ic-text">11世紀卡拉汗王朝建造的宣禮塔，中亞保存最完整的早期伊斯蘭建築之一。周圍散落草原石人（Balbals），是遊牧祭祀文化的見證。</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-title">Chon-Kemin 山谷</div>
+          <div class="ic-text">天山山脈中一條幽靜山谷，兩側雪峰、河流穿行其間，是吉爾吉斯保存最原始的農牧混合生活地帶之一。</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-title">騎馬俯瞰全谷</div>
+          <div class="ic-text">騎馬 2–3 小時上升至制高點，俯瞰整片 Chon-Kemin。河道蜿蜒、牧場點綴其中，是進入吉爾吉斯的第一個深呼吸時刻。</div>
+        </div>
+      </div>
+      <div class="obs-box">
+        <div class="obs-title">👁 可以觀察留意</div>
+        <div class="obs-item"><div class="obs-dot"></div>Burana 塔周圍的石人（Balbals）：臉部雕刻與持物細節，每一座都代表不同的戰士身份</div>
+        <div class="obs-item"><div class="obs-dot"></div>山谷裡的傳統灌溉水渠（aryks）：至今仍是農田灌溉主要方式</div>
+        <div class="obs-item"><div class="obs-dot"></div>馬背上感受吉爾吉斯馬的步伐節奏——體型偏矮壯，耐力極強，為中亞草原馬種</div>
+        <div class="obs-item"><div class="obs-dot"></div>傍晚羊群和牛群回圈的聲音與景象，牧民如何用口哨和犬引導畜群</div>
+      </div>
+      <div class="accom-row">
+        🏡 住宿：<span class="accom-name">Kok Archa Guest House</span> 或 <span class="accom-name">Etno Kompleks Ala Kush</span>
+        <span class="tag tag-earth" style="margin-left:4px;">傳統民宿</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 2 -->
+  <div class="day-card fade-in" id="day2">
+    <div class="day-header">
+      <div class="day-num">
+        <div class="dn-label">DAY</div>
+        <div class="dn-num">2</div>
+        <div class="dn-date">5/25</div>
+      </div>
+      <div class="day-meta">
+        <div class="day-route">Chon-Kemin → Cholpon-Ata → Karakol</div>
+        <div class="tags">
+          <span class="tag tag-sky">伊塞克湖遊船</span>
+          <span class="tag tag-gold">多元文化城市</span>
+          <span class="tag tag-earth">1,700m · 約 260 km</span>
+        </div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="sub-heading">景點介紹</div>
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="ic-title">伊塞克湖 Issyk-Kul</div>
+          <div class="ic-text">世界第二大高山鹹水湖（海拔1,606m），面積6,236 km²，因地熱終年不結冰。湖水呈獨特藍綠色，能見度極高。</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-title">Karakol 多元文化</div>
+          <div class="ic-text">19世紀俄羅斯帝國邊境城市，融合東正教、伊斯蘭、東干（回族）文化。Holy Trinity 教堂與杜甘清真寺相距不遠，是中亞宗教共存縮影。</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-title">Cholpon-Ata 午餐</div>
+          <div class="ic-text">伊塞克湖北岸度假小城，以岩畫遺址著稱。午餐推薦湖鮮——伊塞克湖鱒魚肉質細嫩，是當地招牌。</div>
+        </div>
+      </div>
+      <div class="obs-box">
+        <div class="obs-title">👁 可以觀察留意</div>
+        <div class="obs-item"><div class="obs-dot"></div>湖水顏色隨天氣與水深變化：晴天呈寶石藍，多雲時轉灰綠——同一天內可能截然不同</div>
+        <div class="obs-item"><div class="obs-dot"></div>Holy Trinity 教堂是純木構建築，無一根鐵釘，建於1895年，注意屋頂與窗框的俄式雕刻裝飾</div>
+        <div class="obs-item"><div class="obs-dot"></div>杜甘清真寺的中式飛簷與綠色琉璃瓦屋頂——東干人是19世紀從中國西北逃難至此的回族後裔</div>
+        <div class="obs-item"><div class="obs-dot"></div>市場裡的東干族小吃攤：語言、食物和臉孔讓人感受到中亞與中國之間模糊的文化邊界</div>
+      </div>
+      <div class="accom-row">
+        🏡 住宿：<span class="accom-name">Matsunoki</span> 日式民宿 或 <span class="accom-name">78 Hotel</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 3 -->
+  <div class="day-card fade-in" id="day3">
+    <div class="day-header">
+      <div class="day-num">
+        <div class="dn-label">DAY</div>
+        <div class="dn-num">3</div>
+        <div class="dn-date">5/26</div>
+      </div>
+      <div class="day-meta">
+        <div class="day-route">Karakol → Karakol Gorge → Karakol</div>
+        <div class="tags">
+          <span class="tag tag-grass">森林健行 1–3h</span>
+          <span class="tag tag-sunset">BBQ 午餐</span>
+          <span class="tag tag-earth">輕鬆日 · 約 25km</span>
+        </div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="sub-heading">景點介紹</div>
+      <div class="info-grid-2">
+        <div class="info-card">
+          <div class="ic-title">Karakol Gorge 峽谷</div>
+          <div class="ic-text">天山雲杉覆蓋的高山峽谷，溪流清澈冰涼。5月底冰雪剛融，谷內野花盛開，空氣含強烈松木與草地清香。健行路線平緩，適合各體力程度。</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-title">傍晚東干小吃</div>
+          <div class="ic-text">Ashulanfu（涼粉）由豌豆澱粉製成，佐辣油與醋，口感彈Q。Pirozhki（馬鈴薯餅）外皮酥脆，源自俄式烹飪但已本土化。建議在傍晚市場現點現吃。</div>
+        </div>
+      </div>
+      <div class="obs-box">
+        <div class="obs-title">👁 可以觀察留意</div>
+        <div class="obs-item"><div class="obs-dot"></div>天山雲杉筆直高聳，樹齡可達200–300年，注意樹皮紋理與林下生態——苔蘚、野蘑菇、小型齧齒類</div>
+        <div class="obs-item"><div class="obs-dot"></div>峽谷中的鳥類：可能見到紅嘴山鴉（Red-billed Chough）、戴勝（Hoopoe）等中亞特有種</div>
+        <div class="obs-item"><div class="obs-dot"></div>5月雪線位置——觀察山頂與中腰的積雪邊界，與Day 4進山後的變化對比</div>
+        <div class="obs-item"><div class="obs-dot"></div>Karakol 街頭蘇聯時代的建築格局：寬直棋盤狀道路與計畫式街區，是中亞蘇聯城市規劃的典型留存</div>
+      </div>
+      <div class="accom-row">
+        🏡 住宿：<span class="accom-name">Matsunoki</span> 或 <span class="accom-name">78 Hotel</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 4 -->
+  <div class="day-card fade-in" id="day4">
+    <div class="day-header">
+      <div class="day-num">
+        <div class="dn-label">DAY</div>
+        <div class="dn-num">4</div>
+        <div class="dn-date">5/27</div>
+      </div>
+      <div class="day-meta">
+        <div class="day-route">Karakol → Altyn-Arashan 黃金溫泉</div>
+        <div class="tags">
+          <span class="tag tag-sky">天然溫泉</span>
+          <span class="tag tag-sunset">越野 4WD</span>
+          <span class="tag tag-snow">2,600m · 約 30km</span>
+        </div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="sub-heading">景點介紹</div>
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="ic-title">Altyn-Arashan 黃金溫泉</div>
+          <div class="ic-text">名稱意為「黃金溫泉」，被稱為中亞的瑞士。海拔2,600m，峰頂終年積雪，谷底溫泉水溫達37–42°C，硫磺礦物質豐富。</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-title">越野進山體驗</div>
+          <div class="ic-text">搭乘蘇聯軍卡或Toyota 4Runner翻越河床與碎石山路，路況顛簸但沿途風景壯闊。峽谷逐漸收窄、積雪峰頭慢慢靠近，是緩緩「進入秘境」的儀式感。</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-title">星空浴溫泉</div>
+          <div class="ic-text">海拔2,600m、無光污染，5月底天黑約晚上9–10點。待天黑後泡溫泉仰望星空，是當天最值得等待的體驗。</div>
+        </div>
+      </div>
+      <div class="obs-box">
+        <div class="obs-title">👁 可以觀察留意</div>
+        <div class="obs-item"><div class="obs-dot"></div>越野路上跨越的冰雪融水溪流——5月水量最大，溪水渾濁帶泥沙，與7月清澈截然不同</div>
+        <div class="obs-item"><div class="obs-dot"></div>溫泉池底與岩面的橙黃色礦物沉積（氧化鐵與硫磺），水質的硫磺氣味強度</div>
+        <div class="obs-item"><div class="obs-dot"></div>高山草甸的植被分層：溪邊柳叢→草甸→雲杉林→裸岩雪線，觀察各帶的植物差異</div>
+        <div class="obs-item"><div class="obs-dot"></div>夜晚蒙古包外的溫度驟降速度——日落後30分鐘內從舒適到需要羽絨，感受高山快速降溫</div>
+      </div>
+      <div class="accom-row">
+        🏡 住宿：<span class="accom-name">Ala-Ku Guesthouse</span>
+        <span class="tag tag-earth" style="margin-left:4px;">民宿或吉爾吉斯包</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 5 -->
+  <div class="day-card fade-in" id="day5">
+    <div class="day-header">
+      <div class="day-num">
+        <div class="dn-label">DAY</div>
+        <div class="dn-num">5</div>
+        <div class="dn-date">5/28</div>
+      </div>
+      <div class="day-meta">
+        <div class="day-route">Altyn-Arashan → Jeti-Oguz → Barskoon</div>
+        <div class="tags">
+          <span class="tag tag-sunset">七頭公牛紅岩</span>
+          <span class="tag tag-grass">高山瀑布健行</span>
+          <span class="tag tag-sky">湖畔鱒魚午餐</span>
+          <span class="tag tag-earth">約 110km</span>
+        </div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="sub-heading">景點介紹</div>
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="ic-title">Jeti-Oguz 紅岩峽谷</div>
+          <div class="ic-text">「七頭公牛」之意，由侵蝕形成的鮮紅色砂岩峰柱群。同一地點還有「破心岩」，形如被劈開的心臟，背後有吉爾吉斯愛情悲劇傳說。</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-title">Barskoon 瀑布健行</div>
+          <div class="ic-text">Barskoon 山谷森林茂密，5月融雪期水量最大，瀑布壯觀。健行約2小時。此路線以昔日蘇聯礦區遺跡著稱——山上曾有金礦採掘。</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-title">伊塞克湖鱒魚</div>
+          <div class="ic-text">伊塞克湖鱒魚肉質橙紅，脂肪豐富，以炭烤最能保留原味。可選擇現場釣魚體驗，自己釣自己煮。</div>
+        </div>
+      </div>
+      <div class="obs-box">
+        <div class="obs-title">👁 可以觀察留意</div>
+        <div class="obs-item"><div class="obs-dot"></div>Jeti-Oguz 紅岩的地質——鐵質砂岩受風化與水蝕形成，顏色從橙紅到深棕因氧化程度而異，注意岩面的紋層結構</div>
+        <div class="obs-item"><div class="obs-dot"></div>Barskoon 路上可能見到牧民轉場（Jailoo）景象：一家人趕著羊群、馬群沿山路往高處夏牧場移動</div>
+        <div class="obs-item"><div class="obs-dot"></div>山谷中蘇聯採礦遺址：廢棄的礦坑標示牌和建築殘跡，感受冷戰時期中亞工業開發的歷史痕跡</div>
+        <div class="obs-item"><div class="obs-dot"></div>伊塞克湖南岸視角——背後是天山雪峰，與北岸視角完全不同的壯闊感</div>
+      </div>
+      <div class="accom-row">
+        🏡 住宿：<span class="accom-name">Altyn Oimok</span> 民宿
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 6 -->
+  <div class="day-card fade-in" id="day6">
+    <div class="day-header">
+      <div class="day-num">
+        <div class="dn-label">DAY</div>
+        <div class="dn-num">6</div>
+        <div class="dn-date">5/29</div>
+      </div>
+      <div class="day-meta">
+        <div class="day-route">Barskoon → Skazka Canyon → Bokonbaevo</div>
+        <div class="tags">
+          <span class="tag tag-gold">獵鷹文化體驗</span>
+          <span class="tag tag-sunset">童話彩色峽谷</span>
+          <span class="tag tag-earth">羊毛氈製作 · 約 120km</span>
+        </div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="sub-heading">景點介紹</div>
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="ic-title">Skazka Canyon 童話峽谷</div>
+          <div class="ic-text">「Skazka」俄語意為「童話」。橙紅色砂岩在風蝕下呈現龍形、城堡、波浪等奇特輪廓。午後側光拍照效果最佳，顏色最為飽和。</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-title">獵鷹文化 Berkutchi</div>
+          <div class="ic-text">2016年被列入UNESCO非物質文化遺產。金鵰（Golden Eagle）翼展可達2m，訓練需數年，人鳥之間建立深厚信任。至今在吉爾吉斯延續。</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-title">羊毛氈製作 Shyrdak</div>
+          <div class="ic-text">從羊毛清洗、梳理、鋪排到踩踏定型的完整手工工序。吉爾吉斯氈毯以幾何紋飾著稱，每種圖案都有象徵意涵，代表山川、生命或家族。</div>
+        </div>
+      </div>
+      <div class="obs-box">
+        <div class="obs-title">👁 可以觀察留意</div>
+        <div class="obs-item"><div class="obs-dot"></div>獵鷹人與鷹的互動：鷹停在手臂時的重量感（金鵰可達5kg），以及眼罩（hood）如何讓鷹保持平靜</div>
+        <div class="obs-item"><div class="obs-dot"></div>羊毛氈製作的「踩踏」步驟：羊毛需大量熱水和物理壓力才能氈化，感受從鬆散到緊實的質地變化</div>
+        <div class="obs-item"><div class="obs-dot"></div>Skazka Canyon 在不同時段的光影變化——建議傍晚再回望一次，與正午顏色對比明顯</div>
+        <div class="obs-item"><div class="obs-dot"></div>Bokonbaevo 湖岸的蘆葦帶：觀察水鳥（鸕鶿、野鴨、蒼鷺）棲息，以及湖岸與草原的交界生態帶</div>
+      </div>
+      <div class="accom-row">
+        🏡 住宿：<span class="accom-name">Beltam Yurt Camp</span>
+        <span class="tag tag-grass" style="margin-left:4px;">湖畔吉爾吉斯包</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 7 -->
+  <div class="day-card highlight fade-in" id="day7">
+    <div class="day-header">
+      <div class="day-num">
+        <div class="dn-label">DAY</div>
+        <div class="dn-num">7</div>
+        <div class="dn-date">5/30</div>
+      </div>
+      <div class="day-meta">
+        <div class="day-route">Bokonbaevo → Kochkor → Song-Kul 頌湖 ★</div>
+        <div class="tags">
+          <span class="tag tag-grass">頌湖 3,200m</span>
+          <span class="tag tag-gold">馬奶 Kymyz</span>
+          <span class="tag tag-snow">高原遊牧生活</span>
+          <span class="tag tag-earth">約 160km · 行程靈魂</span>
+        </div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="sub-heading">景點介紹</div>
+      <div class="info-grid">
+        <div class="info-card" style="background:#D6EACE;">
+          <div class="ic-title" style="color:#2F5A28;">Song-Kul 頌湖</div>
+          <div class="ic-text" style="color:#3A5A30;">海拔3,016m的高山淡水湖，面積278 km²，被群山環抱。6月前湖面可能仍有浮冰。夏季牧民攜家帶口移居湖邊，是吉爾吉斯遊牧文化保存最完整的地方。</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-title">真實遊牧生活</div>
+          <div class="ic-text">拜訪實際居住於此的牧民家庭，親眼看到如何擠馬奶、製作 Kymyz（馬奶酒）、搭建氈房。5月底為遊牧季節剛開始，生活節奏最為原始。</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-title">日落與星空</div>
+          <div class="ic-text">3,200m高原視野360度無遮擋，日落後天色從橙紅轉深藍，銀河清晰可見。5月底日落約10pm，星空最佳觀測時段約11pm後。</div>
+        </div>
+      </div>
+      <div class="obs-box">
+        <div class="obs-title">👁 可以觀察留意</div>
+        <div class="obs-item"><div class="obs-dot"></div>湖面顏色：無風時如鏡，映照雪山；有風時湖浪出人意料地大——高原湖泊的波浪特性與海浪截然不同</div>
+        <div class="obs-item"><div class="obs-dot"></div>Kymyz 的味道：微酸、略帶氣泡感，酒精含量約1–3%。注意初次飲用對腸胃的影響，適量嘗試</div>
+        <div class="obs-item"><div class="obs-dot"></div>氈房（Yurt）結構：注意 Tunduk（頂部天窗圓環）的設計——它是通風採光中心，也是吉爾吉斯國旗圖案的來源</div>
+        <div class="obs-item"><div class="obs-dot"></div>高原的身體反應：頭痛、呼吸略快是正常現象，注意補水、放慢動作，有不適及時告知導遊</div>
+        <div class="obs-item"><div class="obs-dot"></div>傍晚羊群、馬群各自歸圈的秩序——牧犬和牧民如何在大草原上精準控管數百頭牲畜</div>
+      </div>
+      <div class="accom-row">
+        🏡 住宿：<span class="accom-name">Yurt Camp Baiysh</span> 或 <span class="accom-name">Nomads Dream</span>
+        <span class="tag tag-grass" style="margin-left:4px;">高原吉爾吉斯包</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 8 -->
+  <div class="day-card fade-in" id="day8">
+    <div class="day-header">
+      <div class="day-num">
+        <div class="dn-label">DAY</div>
+        <div class="dn-num">8</div>
+        <div class="dn-date">5/31</div>
+      </div>
+      <div class="day-meta">
+        <div class="day-route">Song-Kul → Kochkor → 比什凱克</div>
+        <div class="tags">
+          <span class="tag tag-gold">告別晚宴</span>
+          <span class="tag tag-earth">傳統音樂舞蹈</span>
+          <span class="tag tag-earth">回程日 · 約 320km</span>
+        </div>
+      </div>
+    </div>
+    <div class="day-body">
+      <div class="sub-heading">景點介紹</div>
+      <div class="info-grid-2">
+        <div class="info-card">
+          <div class="ic-title">Kochkor 午餐中繼</div>
+          <div class="ic-text">比什凱克以南的小城，以 Shyrdak 氈毯工藝著稱，是許多牧民冬季定居點。午餐後可短暫逛手工藝品攤位，這裡的氈毯價格比首都實惠。</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-title">貝殼家告別晚宴</div>
+          <div class="ic-text">在地道吉爾吉斯家庭享用傳統宴客料理。主食 Beshbarmak（五指麵）象徵最高禮遇，搭配現場口弦琴（Temir Komuz）或馬頭琴演奏、傳統舞蹈，是整趟旅程最溫暖的收尾。</div>
+        </div>
+      </div>
+      <div class="obs-box">
+        <div class="obs-title">👁 可以觀察留意</div>
+        <div class="obs-item"><div class="obs-dot"></div>Beshbarmak 的吃法：傳統上用手直接抓取（名字意為「五根手指」），主人會把最好的羊肉部位夾給尊貴的客人</div>
+        <div class="obs-item"><div class="obs-dot"></div>Temir Komuz（口弦琴）的音色：用嘴唇輕觸、靠口腔共鳴發聲，是世界上最小的樂器之一</div>
+        <div class="obs-item"><div class="obs-dot"></div>從Song-Kul下山途中回望頌湖的最後一眼——下山後湖面消失在山脊線後，是很多旅人印象最深的瞬間</div>
+        <div class="obs-item"><div class="obs-dot"></div>比什凱克夜景與城市喧囂——歷經7天高山草原後重回都市，感受自己對「安靜」與「便利」的重新定義</div>
+      </div>
+      <div class="accom-row">
+        🏡 住宿：<span class="accom-name">Pristine Hotel</span> 或 <span class="accom-name">Duo Hotel</span>
+        <span class="tag tag-earth" style="margin-left:4px;">含末夜住宿，無需額外預訂</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- WEATHER -->
+<section class="section" id="weather">
+  <div class="section-heading">
+    <h2>天氣預報</h2>
+    <div class="line"></div>
+  </div>
+  <div class="weather-grid fade-in">
+    <div class="w-card">
+      <div class="w-loc">比什凱克</div>
+      <div class="w-days">5/22–23 自由日</div>
+      <div class="w-icon">🌦</div>
+      <div class="w-temp-hi">18°C</div>
+      <div class="w-temp-lo">夜間 10–12°C</div>
+      <div class="rain-wrap"><div class="rain-fill" style="width:55%"></div></div>
+      <div class="rain-pct">降雨機率 55%</div>
+    </div>
+    <div class="w-card">
+      <div class="w-loc">Chon-Kemin 草原</div>
+      <div class="w-days">5/24 Day 1</div>
+      <div class="w-icon">🌧</div>
+      <div class="w-temp-hi">15–18°C</div>
+      <div class="w-temp-lo">夜間 6–10°C</div>
+      <div class="rain-wrap"><div class="rain-fill" style="width:50%"></div></div>
+      <div class="rain-pct">降雨機率 45–55%</div>
+    </div>
+    <div class="w-card">
+      <div class="w-loc">Karakol 區域</div>
+      <div class="w-days">5/25–28 Day 2–5</div>
+      <div class="w-icon">⛅</div>
+      <div class="w-temp-hi">14–20°C</div>
+      <div class="w-temp-lo">夜間 5–10°C</div>
+      <div class="rain-wrap"><div class="rain-fill" style="width:40%;background:#C49A2E"></div></div>
+      <div class="rain-pct">降雨機率不穩 10–70%</div>
+    </div>
+    <div class="w-card cold">
+      <div class="w-loc" style="color:#2A5F78;">Song-Kul 3,200m</div>
+      <div class="w-days">5/30 Day 7</div>
+      <div class="w-icon">🌨</div>
+      <div class="w-temp-hi" style="color:#2A5F78;">8–12°C</div>
+      <div class="w-temp-lo" style="color:#7BA7BC;">夜間 0–3°C ❄</div>
+      <div class="rain-wrap"><div class="rain-fill" style="width:45%;background:#7F77DD"></div></div>
+      <div class="rain-pct">降雨/雪機率 45%</div>
+    </div>
+  </div>
+  <div class="note fade-in">
+    <strong>預報說明：</strong>天氣資料僅能取得至 5/23（五天預報極限），5/24後為氣候歷史規律推估。吉爾吉斯高山地區天氣變化快、誤差大。建議出發前 2–3 天使用 <strong>Windy.com</strong> 查詢（可設定自訂海拔），對高山天氣比一般 app 準確。最重要的原則：每天出發前把所有衣物層次都帶在身上或背包裡。
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- OUTFIT -->
+<section class="section" id="outfit">
+  <div class="section-heading">
+    <h2>每日穿搭建議</h2>
+    <div class="line"></div>
+  </div>
+
+  <div class="outfit-day fade-in">
+    <div class="outfit-day-header">
+      <div class="outfit-day-label">5/22–23 · 比什凱克自由日</div>
+      <span class="tag tag-sky">18°C · 降雨機率高</span>
+    </div>
+    <div class="outfit-day-body">
+      <div>
+        <div class="outfit-col-title">白天外出</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>速乾長袖排汗衣</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>薄款外套或連帽衫</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>輕便長褲</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>運動鞋或健行鞋</div>
+      </div>
+      <div>
+        <div class="outfit-col-title">雨天備案</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>防風防雨薄外層（必帶）</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>快乾褲（遇雨不悶）</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>備一件薄乾衣放包包</div>
+      </div>
+      <div>
+        <div class="outfit-col-title">傍晚逛街</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>加刷毛中層或薄毛衣</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>圍巾或頸巾</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>夜間 10–12°C 有感涼意</div>
+      </div>
+    </div>
+    <div class="outfit-tip">逛超市、換匯這兩天重點是放鬆，穿舒適好走的鞋，不用刻意裝備。降雨機率高，折疊雨衣或防水外套放包包就夠了。</div>
+  </div>
+
+  <div class="outfit-day fade-in">
+    <div class="outfit-day-header">
+      <div class="outfit-day-label">Day 1 · 5/24 · Chon-Kemin 山谷騎馬</div>
+      <span class="tag tag-grass">1,800m · 15–18°C</span>
+    </div>
+    <div class="outfit-day-body">
+      <div>
+        <div class="outfit-col-title">騎馬層次穿搭</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>速乾長袖排汗底層</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>刷毛或薄毛衣中層</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>防風外層（騎馬有風）</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>快乾長褲（軟殼或登山褲）</div>
+      </div>
+      <div>
+        <div class="outfit-col-title">腳部</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>健行鞋（防滑，踩馬蹬穩）</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>中筒羊毛或厚棉襪</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>避免拖鞋、涼鞋</div>
+      </div>
+      <div>
+        <div class="outfit-col-title">配件</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>遮陽帽或棒球帽</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>太陽眼鏡</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>防曬乳 SPF50+</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>頸巾（防曬兼保暖）</div>
+      </div>
+    </div>
+    <div class="outfit-tip">騎馬時大腿內側容易磨擦，建議穿有點厚度的長褲，避免緊身褲或牛仔褲。草地可能因前日降雨而泥濘，鞋子選防水或容易清潔的。</div>
+  </div>
+
+  <div class="outfit-day fade-in">
+    <div class="outfit-day-header">
+      <div class="outfit-day-label">Day 2–3 · 5/25–26 · Karakol 城市 + 峽谷健行</div>
+      <span class="tag tag-earth">1,700m · 14–20°C</span>
+    </div>
+    <div class="outfit-day-body">
+      <div>
+        <div class="outfit-col-title">城市觀光（Day 2）</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>速乾長袖或薄款長T</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>薄外套（進出教堂需覆肩）</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>舒適長褲</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>進入清真寺需脫鞋</div>
+      </div>
+      <div>
+        <div class="outfit-col-title">峽谷健行（Day 3）</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>速乾排汗底層</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>防風外層（谷內有涼風）</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>登山長褲或軟殼褲</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>健行鞋（5月谷內泥濘）</div>
+      </div>
+      <div>
+        <div class="outfit-col-title">晚間用餐</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>夜間 5–10°C，加刷毛中層</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>圍巾必備</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>室內餐廳有暖氣，可脫外套</div>
+      </div>
+    </div>
+    <div class="outfit-tip warn">進入清真寺或傳統家庭時，女性建議備一條大圍巾可兼做頭巾。Karakol Gorge 的河邊 BBQ 坐在石頭上，帶一件可以弄髒的外層衣物。</div>
+  </div>
+
+  <div class="outfit-day fade-in">
+    <div class="outfit-day-header">
+      <div class="outfit-day-label">Day 4 · 5/27 · Altyn-Arashan 黃金溫泉</div>
+      <span class="tag tag-snow">2,600m · 10–15°C · 夜 2–5°C</span>
+    </div>
+    <div class="outfit-day-body">
+      <div>
+        <div class="outfit-col-title">越野車 + 進山</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>三層：排汗底 + 刷毛中 + 防風外</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>軟殼或登山長褲</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>帽子、手套備用</div>
+      </div>
+      <div>
+        <div class="outfit-col-title">泡溫泉</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>泳衣（必帶！）</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>快乾毛巾</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>浴後立刻穿暖</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>夾腳拖或涼鞋（浴室用）</div>
+      </div>
+      <div>
+        <div class="outfit-col-title">夜間蒙古包</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>羽絨外套（夜間 2–5°C）</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>保暖內搭褲</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>毛帽</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>厚襪（蒙古包地板冷）</div>
+      </div>
+    </div>
+    <div class="outfit-tip cold">這是行程中第一個高海拔夜晚。泡完溫泉出水瞬間體感更冷，羽絨和毛巾要放在伸手可及的地方。頭髮濕著避免在外久站。</div>
+  </div>
+
+  <div class="outfit-day fade-in">
+    <div class="outfit-day-header">
+      <div class="outfit-day-label">Day 5–6 · 5/28–29 · Issyk-Kul 南岸 / Skazka / Bokonbaevo</div>
+      <span class="tag tag-grass">1,600m · 15–20°C</span>
+    </div>
+    <div class="outfit-day-body">
+      <div>
+        <div class="outfit-col-title">峽谷健行</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>速乾長袖底層</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>防風外層</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>登山長褲</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>防滑健行鞋</div>
+      </div>
+      <div>
+        <div class="outfit-col-title">湖邊散步</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>相對最暖的兩天</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>輕薄長袖 + 薄外套</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>太陽眼鏡（湖面反光強）</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>防曬全天補充</div>
+      </div>
+      <div>
+        <div class="outfit-col-title">Yurt 夜宿</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>湖畔夜風涼，加刷毛層</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>保暖褲備用</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>厚襪或室內拖</div>
+      </div>
+    </div>
+    <div class="outfit-tip">Skazka Canyon 無遮蔭，建議上午或下午晚些時候去，避開正午直曬。高原紫外線比平地強 20–30%，建議每 2 小時補一次防曬。</div>
+  </div>
+
+  <div class="outfit-day fade-in" style="border-color:var(--grass);">
+    <div class="outfit-day-header" style="background:#D6EACE;">
+      <div class="outfit-day-label" style="color:#2F5A28;">Day 7 · 5/30 · Song-Kul 頌湖 3,200m ★ 最重要</div>
+      <span class="tag tag-grass">8–12°C · 夜 0–3°C · 可能降雪</span>
+    </div>
+    <div class="outfit-day-body">
+      <div>
+        <div class="outfit-col-title">白天草原活動</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>排汗底層（貼身）</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>刷毛或厚毛衣中層</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>羽絨外套（日間也需要）</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>防風防水外殼最外層</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>保暖內搭褲 + 軟殼褲</div>
+      </div>
+      <div>
+        <div class="outfit-col-title">夜間氈房</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>毛帽（必帶）</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>薄手套</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>厚羊毛或保暖中筒襪</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>蒙古包有暖爐 + 厚毯</div>
+      </div>
+      <div>
+        <div class="outfit-col-title">特別提醒</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>5月底偶有霜或薄雪</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>行動電源低溫掉電快</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>護唇膏、乳液高原乾燥必備</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>頭髮不要濕著出門</div>
+      </div>
+    </div>
+    <div class="outfit-tip cold">蒙古包暖爐會在入睡前燒熱，睡眠品質通常比想像中好。建議把明天要穿的衣服放在暖爐旁，早起穿衣時不會太痛苦。關鍵是「進出蒙古包」的瞬間——門一開外面就是接近0°C。</div>
+  </div>
+
+  <div class="outfit-day fade-in">
+    <div class="outfit-day-header">
+      <div class="outfit-day-label">Day 8 · 5/31 · 下山回比什凱克 + 告別晚宴</div>
+      <span class="tag tag-gold">從3,200m回到800m · 先冷後暖</span>
+    </div>
+    <div class="outfit-day-body">
+      <div>
+        <div class="outfit-col-title">早上下山</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>維持 Day 7 全層穿搭出發</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>下山途中車內可逐層脫</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>Kochkor 午餐時約回到 18°C</div>
+      </div>
+      <div>
+        <div class="outfit-col-title">告別晚宴</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>可換上稍微整齊的上衣</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>進屋後暖和，薄外套即可</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>建議備一件乾淨備用上衣</div>
+      </div>
+      <div>
+        <div class="outfit-col-title">若當晚搭機</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>機場冷氣強，帶薄外套</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>紅眼班機備頸枕</div>
+        <div class="outfit-item"><span class="outfit-check">✓</span>行李在晚宴前整理好</div>
+      </div>
+    </div>
+    <div class="outfit-tip">告別晚宴是在地家庭的私人款待，不需正式服裝，整潔舒適即可。建議先在飯店 check-in 放下大件行李，輕裝赴宴。</div>
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- PACK LIST -->
+<section class="section" id="pack">
+  <div class="section-heading">
+    <h2>輕量化打包清單</h2>
+    <div class="line"></div>
+  </div>
+  <div class="pack-grid fade-in">
+    <div class="pack-card">
+      <div class="pack-cat">上半身（共 7–8 件）</div>
+      <div class="pack-item"><div class="pack-dot must"></div>速乾長袖排汗衣 × 3<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot must"></div>刷毛中層（薄毛衣）× 1<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot must"></div>輕量羽絨外套 × 1<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot must"></div>防風防水外殼 × 1<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot"></div>較整潔的備用上衣 × 1（告別晚宴）</div>
+    </div>
+    <div class="pack-card">
+      <div class="pack-cat">下半身（共 4–5 件）</div>
+      <div class="pack-item"><div class="pack-dot must"></div>快乾登山長褲 × 2<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot must"></div>保暖內搭褲 × 1<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot must"></div>泳衣 × 1（Day 4 溫泉）<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot"></div>短褲或裙 × 1（城市日可選）</div>
+      <div class="pack-item"><div class="pack-dot"></div>速乾內褲 × 5</div>
+    </div>
+    <div class="pack-card">
+      <div class="pack-cat">鞋類 + 頭部配件</div>
+      <div class="pack-item"><div class="pack-dot must"></div>防滑健行鞋（已磨合）<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot must"></div>拖鞋或涼鞋（溫泉、室內）<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot"></div>中筒羊毛/厚棉襪 × 3–4 雙</div>
+      <div class="pack-item"><div class="pack-dot must"></div>毛帽<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot"></div>薄手套</div>
+      <div class="pack-item"><div class="pack-dot must"></div>頸巾/圍巾<span class="must-label">必</span></div>
+    </div>
+    <div class="pack-card">
+      <div class="pack-cat">防曬 + 護膚</div>
+      <div class="pack-item"><div class="pack-dot must"></div>防曬乳 SPF50+ 大容量<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot must"></div>太陽眼鏡（UV400）<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot"></div>遮陽帽</div>
+      <div class="pack-item"><div class="pack-dot must"></div>護唇膏（高原乾裂嚴重）<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot"></div>保濕乳液（全身用）</div>
+      <div class="pack-item"><div class="pack-dot must"></div>快乾毛巾 × 1<span class="must-label">必</span></div>
+    </div>
+    <div class="pack-card">
+      <div class="pack-cat">衛生 + 個人用品</div>
+      <div class="pack-item"><div class="pack-dot must"></div>濕紙巾（大量）<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot must"></div>乾洗頭 / 乾洗澡噴霧<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot must"></div>個人慣用藥品<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot"></div>高山反應備藥（可詢問醫師）</div>
+      <div class="pack-item"><div class="pack-dot"></div>腸胃藥、止痛退燒藥</div>
+      <div class="pack-item"><div class="pack-dot"></div>OK繃 / 簡易急救包</div>
+      <div class="pack-item"><div class="pack-dot"></div>防蚊液（DEET型）</div>
+    </div>
+    <div class="pack-card">
+      <div class="pack-cat">3C + 文件 + 財務</div>
+      <div class="pack-item"><div class="pack-dot must"></div>行動電源（蒙古包無插座）<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot must"></div>歐規轉接頭 Type C/F 220V<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot must"></div>頭燈（蒙古包夜間）<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot must"></div>護照（回台後6個月以上效期）<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot must"></div>電子簽證列印版<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot must"></div>美金現金（換 som 用）<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot must"></div>旅遊保險證明<span class="must-label">必</span></div>
+      <div class="pack-item"><div class="pack-dot"></div>離線地圖（Maps.me）+ 吉爾吉斯 SIM 卡</div>
+    </div>
+  </div>
+  <div class="note fade-in" style="margin-top: 20px;">
+    <strong>行李建議：</strong>托運行李 1 件（≤23 kg）+ 手提 1 件（≤10 kg）。大件行李可寄放比什凱克飯店，每天只帶小背包（15–25L）上車即可。大件行李在飯店保管直到行程結束。
+  </div>
+</section>
+
+<footer>
+  吉爾吉斯行前指南 · 2026/5/22–5/31 · BekRuby / go2mountains · bekruby.kg@gmail.com
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); }
+  });
+}, { threshold: 0.08 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+const navLinks = document.querySelectorAll('nav a[href^="#"]');
+const sections = [...navLinks].map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+window.addEventListener('scroll', () => {
+  let cur = '';
+  sections.forEach(s => { if (window.scrollY >= s.offsetTop - 80) cur = '#' + s.id; });
+  navLinks.forEach(a => { a.classList.toggle('active', a.getAttribute('href') === cur); });
+}, { passive: true });
+</script>
+</body>
+</html>
